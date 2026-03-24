@@ -6,3 +6,4 @@ else
     echo "SERVICE CRITICAL: $service_name est arrêté"
     exit 2
 fi
+free -h
